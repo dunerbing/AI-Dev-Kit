@@ -1,0 +1,14 @@
+﻿# Anthropic 官方 API 示例
+ANTHROPIC_API_KEY=sk-ant-xxxx
+
+# DeepSeek 接入 Claude Code 示例
+ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic
+ANTHROPIC_API_KEY=sk-xxxx
+
+# 自定义网关示例
+ANTHROPIC_BASE_URL=http://127.0.0.1:4000
+ANTHROPIC_AUTH_TOKEN=your-local-gateway-key
+
+# 局域网另一台电脑上的自定义网关示例
+ANTHROPIC_BASE_URL=http://192.168.1.23:4000
+ANTHROPIC_AUTH_TOKEN=your-lan-gateway-key
